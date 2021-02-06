@@ -5,7 +5,7 @@
 
 **Gebruiker interactie:** Liken, Filteren, Chatten.
 
-**Moeilijkheden: ** Connecties maken, Waarheid vertellen.
+**Moeilijkheden:**  Connecties maken, Waarheid vertellen.
 
 **Gevaren:** Neppe mensen, Hackers.
 

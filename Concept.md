@@ -9,7 +9,7 @@
 
 # Concept ideeën 
 Wanneer ik favorieten films like wil ik profielen filter op basis van de gekozen films zodat ik kan chatten met mensen met de zelfden interesses.
-
+Wanneer ik 
 Wanneer ik wil ik zodat ik
 Wanneer ik wil ik zodat ik
 

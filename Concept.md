@@ -8,10 +8,12 @@
 **Gevaren:** Neppe mensen, Hackers.
 
 # Concept ideeën 
-Wanneer ik favorieten films like wil ik profielen filter op basis van de gekozen films zodat ik kan chatten met mensen met de zelfden interesses.
-Wanneer ik 
-Wanneer ik wil ik zodat ik
-Wanneer ik wil ik zodat ik
+Wanneer ik de hond wil uitlaten wil ik dit samen doen met iemand anders zodat ik niet alleen buiten loop.
+Wanneer ik een film kijk wil ik dit samen doen met iemand anders zodat ik gezamenlijk dit kan doen.
+Wanneer ik ga eten wil ik dit samen doen met iemand anders zodat ik iemand heb om mee te praten.
+Wanneer mensen alleen in een bejaardenhuis zitten wil ik dat ze nieuwe mensen leren kennen zodat ze niet meer alleen zijn.
+
+
 
 # 5 Job Stories
 

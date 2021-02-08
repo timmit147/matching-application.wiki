@@ -7,15 +7,19 @@
 
 **Gevaren:** Neppe mensen, Hackers.
 
-# Concept ideeën 
+# 5 Job Stories
 Wanneer ik de hond wil uitlaten wil ik dit samen doen met iemand anders zodat ik niet alleen buiten loop.
+
 Wanneer ik een film kijk wil ik dit samen doen met iemand anders zodat ik gezamenlijk dit kan doen.
+
 Wanneer ik ga eten wil ik dit samen doen met iemand anders zodat ik iemand heb om mee te praten.
+
 Wanneer mensen alleen in een bejaardenhuis zitten wil ik dat ze nieuwe mensen leren kennen zodat ze niet meer alleen zijn.
 
+Wanneer de doelgroep muziek luistert wil ik dat ze mensen gaan ontmoeten met de zelfden interesse zodat ze een betere match zijn.
 
-
-# 5 Job Stories
+## Gekozen job story
+Wanneer ik een film kijk wil ik dit samen doen met iemand anders zodat ik gezamenlijk dit kan doen.
 
 ### Gebruikers
-Koppel mensen op basis van favorieten films.
+De doelgroep voor de applicatie zijn mensen die veel films kijken. De doelgroep wordt gefilterd op de verschillenden categorieën films die ze leuk vinden.

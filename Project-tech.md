@@ -8,8 +8,8 @@
 **Gevaren:** Neppe mensen, Hackers.
 
 # Concept
-matching app op basis favorieten films
-films profiel kan zien top 3 favorieten films
+Een app dat er voor zorgt dat mensen gekoppeld worden op basis van de favorieten film. 
+
 
 feature toevoegen van films en zien in profiel
 feature filteren op categorie
@@ -19,18 +19,14 @@ cat b
 
 
 # 5 Job Stories
-Wanneer ik de hond wil uitlaten wil ik dit samen doen met iemand anders zodat ik niet alleen buiten loop.
+Wanneer ik verschillenden mensen heb met verschillenden films wil ik deze koppelen met elkaar op basis van films zodat je mensen met de zelfden film interesse bij elkaar zet.
 
-Wanneer ik een film kijk wil ik dit samen doen met iemand anders zodat ik gezamenlijk dit kan doen.
+Wanneer ik een film toevoeg wil ik zie welken mensen ook deze film hebben gelikt zodat ik met deze mensen kan praten.
 
-Wanneer ik ga eten wil ik dit samen doen met iemand anders zodat ik iemand heb om mee te praten.
-
-Wanneer mensen alleen in een bejaardenhuis zitten wil ik dat ze nieuwe mensen leren kennen zodat ze niet meer alleen zijn.
-
-Wanneer de doelgroep muziek luistert wil ik dat ze mensen gaan ontmoeten met de zelfden interesse zodat ze een betere match zijn.
+Wanneer ik iemand zoek wil ik filteren op mensen die het zelfden genre leuk vinden.
 
 ## Gekozen job story
-Wanneer ik een film kijk wil ik dit samen doen met iemand anders zodat ik gezamenlijk dit kan doen.
+Wanneer ik verschillenden mensen heb met verschillenden films wil ik deze koppelen met elkaar op basis van films zodat je mensen met de zelfden film interesse bij elkaar zet.
 
 
 # Eisen lijst

@@ -1,4 +1,4 @@
-# Eisen lijst
+# Eisen klant
 **Connecties zoeken:** samen zijn, Gezamenlijke interesse.
 
 **Gebruiker interactie:** Liken, Filteren, Chatten.
@@ -21,5 +21,15 @@ Wanneer de doelgroep muziek luistert wil ik dat ze mensen gaan ontmoeten met de 
 ## Gekozen job story
 Wanneer ik een film kijk wil ik dit samen doen met iemand anders zodat ik gezamenlijk dit kan doen.
 
+
+# Eisen lijst
+* Genre liken
+* Films liken
+* Chatten
+* Mensen filter op basis van gekozen films en genres
+* zien welke films andere leuk vinden
+
+
+
 ### Gebruikers
-De doelgroep voor de applicatie zijn mensen die veel films kijken. De doelgroep wordt gefilterd op de verschillenden categorieën films die ze leuk vinden.
+De doelgroep voor de applicatie zijn mensen die veel films kijken. De doelgroep wordt gefilterd op de verschillenden films en genres die ze leuk vinden.

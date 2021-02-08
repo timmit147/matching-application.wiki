@@ -7,6 +7,12 @@
 
 **Gevaren:** Neppe mensen, Hackers.
 
+# Concept
+matching app op basis favorieten films
+films profiel kan zien top 3 favorieten films
+
+feature toevoegen van films en zien in profiel
+
 # 5 Job Stories
 Wanneer ik de hond wil uitlaten wil ik dit samen doen met iemand anders zodat ik niet alleen buiten loop.
 

@@ -12,6 +12,11 @@ matching app op basis favorieten films
 films profiel kan zien top 3 favorieten films
 
 feature toevoegen van films en zien in profiel
+feature filteren op categorie
+cat a
+cat b
+
+
 
 # 5 Job Stories
 Wanneer ik de hond wil uitlaten wil ik dit samen doen met iemand anders zodat ik niet alleen buiten loop.

@@ -97,12 +97,17 @@ Wanneer je informatie stuurt via het internet kan je dat doen via poort 80 alle 
 Wanneer je iets zoekt op het internet kan je gebruik maken van een URL zoals dit: http://eloquentjavascript.net/13_browser.html
 
 Protocol **http://**eloquentjavascript.net/13_browser.html
+
 server http://**eloquentjavascript.net**/13_browser.html
+
 path http://eloquentjavascript.net/**13_browser.html**
 
 Machines die gekopeld zijn aan het internet gebruiken een IP address voorbeeld: 149.210.142.219 or 2001:4860:4860::8888. Een URL verwijst naar een IP address zodat het voor de gebruiker makkelijk om informatie te zoeken in mensen taal.
 
 ### the sandbox
 The sandbox is een term dat beschijft dat bijvoorbeeld een browser kan zeggen welke programma's wel en welke niet veilig zijn. Sandbox betekent net zoals kleine kinderen dat je alleen hier in mag spelen en niet daar buiten. Doordat er limieten zijn in wat je kan doen in een browser is het voor de gebruiker veilig te gebruiken en kunnen dieven geen virussen maken die informatie kunnen stelen.
+
+### Compatibility and the browser wars
+Vroeger toen het web nog nieuw was wilden verschillenden browsers de besten zijn waardoor er vaak veel nieuw features toegevoegd werden waar vaak veel bugs in zaten waardoor het voor developers lastig werd om websites te maken. Nu is het zo dat er verschillenden browsers zijn met minder bugs waardoor het maken van een website makkelijker is te doen.
 
 ## Chapter 14: The Document Object Model

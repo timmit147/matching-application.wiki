@@ -89,7 +89,7 @@ Wanneer je alle data laat loopen met de lycanthrope’s log krijg je een uitkoms
 
 ## Chapter 13: JavaScript And The Browser
 ### Networks and the Internet
-Het internet is kabels dat grote hoeveelheid bits stuurt in minder dan 1 seconden.
+Het internet is kabels dat grote hoeveelheid bits stuurt in minder dan 1 seconden naar anderen computers over de hele wereld(wereldwijd netwerk). Je kan op het internet verschillenden dingen doen zoals e-mails sturen, Bellen met je mobiel en Surfen op het web.
 
 ### The Web 
 Wanneer je informatie stuurt via het internet kan je dat doen via poort 80 alle informatie met deze poort het web. 
@@ -111,3 +111,53 @@ The sandbox is een term dat beschijft dat bijvoorbeeld een browser kan zeggen we
 Vroeger toen het web nog nieuw was wilden verschillenden browsers de besten zijn waardoor er vaak veel nieuw features toegevoegd werden waar vaak veel bugs in zaten waardoor het voor developers lastig werd om websites te maken. Nu is het zo dat er verschillenden browsers zijn met minder bugs waardoor het maken van een website makkelijker is te doen.
 
 ## Chapter 14: The Document Object Model
+### Document structure
+DOM is de afkorting van Document structure. DOM in een html website is alle elementen waar een interactie mee kan hebben.
+
+
+### Trees
+Eem tree is een structuur van data. Bij de DOM begint dit altijd bij  document.documentElement dit is de stam van de boom en hoe groter het project hoe meer takken een boom krijgt.
+
+### Moving through the tree
+Je kan door de tree navigeren met de verschilenden propertys: parentNode, childNodes, firstChild, lastChild, previousSibling, nextSibling.
+
+Wanneer je bijvoorbeeld naar eerste h2 wil gaan in de body kan je gebruik maken van firstChild zonder het specifieke element te noemen.
+
+### Changing the document
+Wanneer je weet hoe je kan navigeren door de tree kan je deze ook aanpassen met DOM Manupulatie  bijvoorbeeld get.firstChild.
+
+### Attributes
+Je kan met de DOM ook een specefieke HTML tag aanspreken door:
+
+> let paras = document.body.getElementsByTagName("p");
+
+Dit voorbeeld zoekt in de tree naar body en zoekt naar een tag met een p.
+
+### Layout
+
+### Styling
+Met de CSS (Cascading Style Sheets) kan je de styling van een bestand veranderen deze inline styling overruled dit.
+
+**Inline**
+
+> <p> style="color: green">Green link
+
+**CSS**
+
+![image](https://user-images.githubusercontent.com/29665951/107517189-b5e30380-6bad-11eb-8e3e-ef705e6fcd6f.png)
+
+
+### Cascading styles
+Je kan met CSS makelijk door de tree navigeren.
+
+> Body main section h1{ }
+
+Meestal heb je een apart css bestand waar je alle styling doet die je linkt naar een pagina.
+
+### Query selectors
+Je kan met DOM ook de Cascading styles beinvloeden door gebruik te maken van een Query selector.
+
+document.querySelectorAll(".animal").length;
+
+// Dit geeft de hoeveelheid elementen terug met de class animal.
+

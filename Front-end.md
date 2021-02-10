@@ -133,8 +133,6 @@ Je kan met de DOM ook een specefieke HTML tag aanspreken door:
 
 Dit voorbeeld zoekt in de tree naar body en zoekt naar een tag met een p.
 
-### Layout
-
 ### Styling
 Met de CSS (Cascading Style Sheets) kan je de styling van een bestand veranderen deze inline styling overruled dit.
 

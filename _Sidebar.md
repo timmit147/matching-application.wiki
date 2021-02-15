@@ -1,6 +1,6 @@
 # Concept 
 
-Ideas & Concept
+[Ideas & Concept](https://github.com/timmit147/matching-application/wiki)
 
 [Job stories](https://github.com/timmit147/matching-application/wiki/5-Job-Stories)
 

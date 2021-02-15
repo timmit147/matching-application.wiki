@@ -2,10 +2,10 @@
 
 Ideas & Concept
 
-Job Stories
+[Job stories](https://github.com/timmit147/matching-application/wiki/5-Job-Stories)
 
-Requirements
+[Requirements](https://github.com/timmit147/matching-application/wiki/Eisen-opdrachtgever)
 
-Wireframe
+[Wireframe](https://github.com/timmit147/matching-application/wiki/Wireframe)
 
 Design & Styling

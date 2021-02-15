@@ -8,4 +8,4 @@ Ideas & Concept
 
 [Wireframe](https://github.com/timmit147/matching-application/wiki/Wireframe)
 
-Design & Styling
+[Design & Styling](https://github.com/timmit147/matching-application/wiki/Design)

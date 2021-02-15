@@ -1,4 +1,4 @@
-# Concept 
+## Concept 
 
 [Ideas & Concept](https://github.com/timmit147/matching-application/wiki)
 
@@ -9,3 +9,7 @@
 [Wireframe](https://github.com/timmit147/matching-application/wiki/Wireframe)
 
 [Design & Styling](https://github.com/timmit147/matching-application/wiki/Design)
+
+## Onderzoek
+
+[Progressive Enhancement](https://github.com/timmit147/matching-application/wiki/Progressive-Enhancement)

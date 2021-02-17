@@ -48,5 +48,19 @@ Je kan hiermee een functie stil zetten of laten wachten voor een bepaalden tijd 
 ## Debouncing
 Wanneer je niet wil dat een event te vaak gebeurd kan je met setTimeout Debounding.
 
-# Chapter 18: HTTP and Forms
+# Chapter 18: HTTP en Forms
+
+## The protocol
+Wanneer je de browser iets vraagt via http kan dat met "GET", "POST", en  "DELETE" dit zijn de method van opvragen. na de methode komt het path waarbij je een specifieke locatie opvraagt op een server.
+
+Je kan error codes krijgen wanneer het begint met 2 is alles goed 4 is er een fout met de vraag 5 is er een fout op de server waar je niks aan kan doen.
+
+Wanneer je een pagina opvraagt kan je precies zien wanneer het laatsten is aangepast en hoe groot het bestand is.
+
+## Browsers en HTTP
+Met een form kan je eigen data naar een server sturen. Wanneer je in de URL speciale tekens wil schijven zoals een ? gebruik je deze code %3F omdat de URL geen speciale tekens kan lezen. 
+
+## Fetch
+
+
 

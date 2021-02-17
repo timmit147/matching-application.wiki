@@ -42,5 +42,11 @@ Hiermee kan je instellen wanneer is wordt geladen.
 ## Events and the event loop
 Wanneer je een event gaat laden kan dit lang duren en moeten andere events wachten door verschillenden events in ander bestanden te laden kan je verschillenden dingen tegelijk opvragen.
 
+## Timers
+Je kan hiermee een functie stil zetten of laten wachten voor een bepaalden tijd in millisecondes.
+
+## Debouncing
+Wanneer je niet wil dat een event te vaak gebeurd kan je met setTimeout Debounding.
+
 # Chapter 18: HTTP and Forms
 

@@ -61,6 +61,23 @@ Wanneer je een pagina opvraagt kan je precies zien wanneer het laatsten is aange
 Met een form kan je eigen data naar een server sturen. Wanneer je in de URL speciale tekens wil schijven zoals een ? gebruik je deze code %3F omdat de URL geen speciale tekens kan lezen. 
 
 ## Fetch
+Met fetch kan je via een url data sturen en ontvangen en daarna tonen op een pagina.
 
+## HTTP sandboxing
+Dit is een beveiliging in de browser zodat je niet zomaar code kunnen aanpassen zonder toepassing.
+
+## Appreciating HTTP
+Je kan code laten draaien op de server inplaats in de browser waardoor bijvoorbeeld een website sneller werkt.
+
+## Security and HTTPS
+Wanneer je privé informatie stuurt via het internet kan je niet normalen http gebruiken maar moet je https gebruiken dit zorgt er voor dat de server eerst checkt of dit een veilige verbinding is voordat informatie gestuurd wordt.
+
+## Form fields
+Met de <form> tag kan je informatie sturen via het internet wanneer je dit niet doet stuurt die de informatie alleen naar het browser. Informatie dat je kan versuren zijn text, password (dit kan de gebruiker niet zien), checkbox, radio en file.
+
+## Focus
+Wat een form anders maakt dan andere elementen is dat je kan focussen op het element waardoor je met de tab toets van het enen input veld kan gaan naar de anderen. Standaard heeft een browser een autofocus maar dit kan je aanpassen met javascript. Het is mogelijk om een focus toevoegen aan html elementen die dat niet hebben.
+
+## Disabled fields
 
 

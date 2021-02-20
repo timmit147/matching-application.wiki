@@ -82,5 +82,7 @@ Wat een form anders maakt dan andere elementen is dat je kan focussen op het ele
 Je kan een veld niet actief maken dan wordt die grijs maar wat ik heb geleerd in anderen lessen is dat progressive disclosure hier beter werkt.
 
 ## The form as a whole
+Voordat een form verstuurd wordt kan je met javascript controleren of allen velden zijn ingevuld of dat de goede informatie is beschreven. Wanneer alles klopt kan je met de submit button het formulier versturen of met enter.
 
+## Text fields
 

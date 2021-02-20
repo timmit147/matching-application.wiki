@@ -79,5 +79,8 @@ Met de <form> tag kan je informatie sturen via het internet wanneer je dit niet 
 Wat een form anders maakt dan andere elementen is dat je kan focussen op het element waardoor je met de tab toets van het enen input veld kan gaan naar de anderen. Standaard heeft een browser een autofocus maar dit kan je aanpassen met javascript. Het is mogelijk om een focus toevoegen aan html elementen die dat niet hebben.
 
 ## Disabled fields
+Je kan een veld niet actief maken dan wordt die grijs maar wat ik heb geleerd in anderen lessen is dat progressive disclosure hier beter werkt.
+
+## The form as a whole
 
 

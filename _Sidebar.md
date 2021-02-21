@@ -2,7 +2,7 @@
 
 [Ideeën & Concept](https://github.com/timmit147/matching-application/wiki)
 
-[Job stories % Functionaliteit](https://github.com/timmit147/matching-application/wiki/5-Job-Stories)
+[Job stories](https://github.com/timmit147/matching-application/wiki/5-Job-Stories)
 
 [Eisen](https://github.com/timmit147/matching-application/wiki/Eisen-opdrachtgever)
 

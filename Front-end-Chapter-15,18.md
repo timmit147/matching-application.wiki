@@ -85,4 +85,7 @@ Je kan een veld niet actief maken dan wordt die grijs maar wat ik heb geleerd in
 Voordat een form verstuurd wordt kan je met javascript controleren of allen velden zijn ingevuld of dat de goede informatie is beschreven. Wanneer alles klopt kan je met de submit button het formulier versturen of met enter.
 
 ## Text fields
+Je kan hiermee tekst manipuleren bijvoorbeeld door het vervangen van informatie.
 
+## Storing data client-side
+Het opslaan van variabelen blijft niet voor altijd wanneer je een pagina opnieuw laad zijn alle variabelen gereset. Met localStorage kan je variabelen opslaan in je browser totdat het is overschreven.

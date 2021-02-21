@@ -4,6 +4,8 @@
 
 [Job stories](https://github.com/timmit147/matching-application/wiki/5-Job-Stories)
 
+[Feature](https://github.com/timmit147/matching-application/wiki/Feature)
+
 [Eisen](https://github.com/timmit147/matching-application/wiki/Eisen-opdrachtgever)
 
 [Wireframe](https://github.com/timmit147/matching-application/wiki/Wireframe)

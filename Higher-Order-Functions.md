@@ -21,3 +21,10 @@ Je kan met code een array filter maar in plaats van de originele array te verand
 ?
 
 ## Composability
+Dit gaat er over dat wanneer je een grote functie maakt je het beste de code verkleint en met kleine functie je niet altijd hoeft te verkleinen omdat het minder verschil maakt.
+
+## Strings and character codes
+Uitleg hoe je iconen kan gebruiken en lezen.
+
+## Recognizing text
+Met de countBy kan je een functie schijven dat zoekt hoeveel text het zelfden is.

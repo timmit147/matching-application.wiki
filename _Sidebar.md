@@ -13,3 +13,5 @@
 ## Onderzoek
 
 [Progressive Enhancement](https://github.com/timmit147/matching-application/wiki/Progressive-Enhancement)
+[Front-end:-Scope](https://github.com/timmit147/matching-application/wiki/Front-end:-Scope)
+[Front-end:-Context](https://github.com/timmit147/matching-application/wiki/Front-end:-Context)

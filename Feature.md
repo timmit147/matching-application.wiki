@@ -1,0 +1,1 @@
+Ik ga een formulier maken waarbij ik informatie kan updaten in de database. Ik wil beginnen met naam en leeftijd en als dat lukt wil ik de favorieten films kunnen toevoegen en verwijder.

@@ -61,4 +61,6 @@ Wanneer je een script gaat laden in een bestand met variabelen heb je te maken m
 ```
 
 ## Bronnen
+What is the difference between scope and context in javascript. (2014, 22 oktober). [Video]. YouTube. https://www.youtube.com/watch?v=hDT3IbvH-9I
+
 Pavlutin, D. (2020, 24 april). A Simple Explanation of Scope in JavaScript. Dmitri Pavlutin Blog. https://dmitripavlutin.com/javascript-scope/

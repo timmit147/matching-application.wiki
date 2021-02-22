@@ -1,5 +1,5 @@
 # Scope
-De scope is het gebied waar de variablen invloed op hebben. Je hebt bij variabelen local en global variabelen de global variabelen ziet alles en de local variabelen kan alleen in een bepaalden functie.
+De scope is het gebied waar de variablen invloed op heeft. 
 
 ## Const scope
 

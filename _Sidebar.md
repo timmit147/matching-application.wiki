@@ -21,3 +21,6 @@
 [Front-end:-Context](https://github.com/timmit147/matching-application/wiki/Front-end:-Context)
 
 [Formater-en-linter](https://github.com/timmit147/matching-application/wiki/Formater-en-linter)
+
+[Refactored](https://github.com/timmit147/matching-application/wiki/Refactored)
+

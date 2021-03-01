@@ -73,3 +73,84 @@ app.get('/', (req, res) => {
 });
 ```
 
+
+## Variablen op verschillenden locaties
+Wanneer ik een nieuwe functie maak plaats ik meestal de variabelen die ik vaker gebruik dicht bij de functie maar het is beter dat ik dat bovenaan de pagina plaats.
+
+### Slecht
+```javascript
+const port = 3000
+const path = require('path');
+
+const pug = require('pug');
+
+app.set('view engine', 'pug')
+
+
+var bodyParser = require('body-parser')
+app.use(bodyParser.json());
+app.use(express.urlencoded());
+
+var name = "jon";
+var age = "22";
+
+// profiel pagina
+app.get('/', (req, res) => {
+
+    res.render('profiel', {
+        name: name,
+        age: age
+    })
+
+});
+```
+
+### Goed
+```javascript
+app.use(bodyParser.json());
+app.use(express.urlencoded());
+
+app.set('view engine', 'pug')
+
+const port = 3000
+const path = require('path');
+const pug = require('pug');
+var bodyParser = require('body-parser')
+var name = "jon";
+var age = "22";
+
+// profiel pagina
+app.get('/', (req, res) => {
+
+    res.render('profiel', {
+        name: name,
+        age: age
+    })
+
+});
+```
+
+## Onduidelijke instructies
+Ik schijf vaan uitleg die ik alleen begrijp maar ik moet beter uitleggen wat de code doet en welke actie er voor zorgt dat de functie van start gaat. Ook moet ik hier geen Nederlands gaan schijven maar alleen Engels.
+
+### Slecht
+```javascript
+// Localhost
+
+// Pug
+
+// profiel pagina
+
+// verander info pagina
+```
+
+### Goed
+```javascript
+// Connect localhost 
+
+// Add Pug to script to use in code
+
+// Create profile page when typing in url /profile
+
+// Change profile page after post action /changeinfo
+```

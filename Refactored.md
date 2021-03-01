@@ -1,5 +1,5 @@
 # Refactored
-Soms maak ik de code niet goed overzichtelijk of gebruik ik onduidelijke namen maar met de onderstaande aanpassingen gaat mijn code er beter uit zien.
+Soms maak ik de code niet overzichtelijk of gebruik ik onduidelijke namen maar met de onderstaande aanpassingen gaat mijn code er beter uit zien.
 
 ## Variable names
 Ik gebruik nu Nederlands en Engels door elkaar maar ik kan beter alles in het Engels schijven en meer specifiek zeggen wat de variabelen doet inplaats van name first name of fullname.

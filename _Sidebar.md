@@ -20,6 +20,10 @@
 
 [Front-end:-Context](https://github.com/timmit147/matching-application/wiki/Front-end:-Context)
 
+[Front-end: Closures](https://github.com/timmit147/matching-application/wiki/Front-end:-Closures)
+
+[Front-end: Hoisting](https://github.com/timmit147/matching-application/wiki/Front-end:-Hoisting)
+
 [Formater-en-linter](https://github.com/timmit147/matching-application/wiki/Formater-en-linter)
 
 [Refactored](https://github.com/timmit147/matching-application/wiki/Refactored)

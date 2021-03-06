@@ -6,8 +6,6 @@
 
 [Feature](https://github.com/timmit147/matching-application/wiki/Feature)
 
-[Eisen](https://github.com/timmit147/matching-application/wiki/Eisen-opdrachtgever)
-
 [Wireframe](https://github.com/timmit147/matching-application/wiki/Wireframe)
 
 [Design & Styling](https://github.com/timmit147/matching-application/wiki/Design)

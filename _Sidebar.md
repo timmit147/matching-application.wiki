@@ -18,6 +18,8 @@
 
 [Database-toevoegen](https://github.com/timmit147/matching-application/wiki/Database-toevoegen)
 
+[Deployment](https://github.com/timmit147/matching-application/wiki/Deployment)
+
 [Progressive Enhancement](https://github.com/timmit147/matching-application/wiki/Progressive-Enhancement)
 
 [Front-end:-Scope](https://github.com/timmit147/matching-application/wiki/Front-end:-Scope)

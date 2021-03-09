@@ -4,8 +4,8 @@ De database die ik gebruik voor dit project is MongoDB omdat dit makkelijk te ge
 
 Bij MongoDB kan je MongoDBCompass installeren op je computer om snel data te kunnen bekijken en aanpassen in je database.
 
-## Connecten met database
-Wanneer je wil conecten met de database kan dat makkelijk met een url naar de database. Belangrijk om te weten is wanneer je een wachtwoord gebruikt met cijfers en hoofdletters dit moet schijven in unicode.
+## Toevoegen van database
+Wanneer je de database wil toevoegen kan dat makkelijk met een url naar de database. Belangrijk om te weten is wanneer je een wachtwoord gebruikt met cijfers en hoofdletters dit moet schijven in unicode.
 
 **Fout**
 ```html

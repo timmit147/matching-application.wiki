@@ -2,7 +2,9 @@
 
 # Concept
 
-Een app dat er voor zorgt dat mensen gekoppeld worden op basis van de favorieten film. 
+Een app dat er voor zorgt dat mensen gekoppeld worden op basis van de favorieten film. Ik wil dat er 3 hoofdpagina's zijn match waar je mensen kan vinden met de zelften intressen in films, chat waar je berichten kan sturen naar mensen waar je een match mee hebt en profiel waar je eigen films en persoonlijke gegevens kan aanpassen. 
+
+De feature die ik hier op wil baseren is het aanpassen van het profiel en films toevoegen en verwijderen in de database.
 
 ## Doelgroep
 De doelgroep voor de applicatie zijn mensen die veel films kijken. De doelgroep wordt gefilterd op de verschillenden films en genres die ze leuk vinden.

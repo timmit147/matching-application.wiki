@@ -10,6 +10,8 @@
 
 [Design & Styling](https://github.com/timmit147/matching-application/wiki/Design)
 
+[Codeplan](https://github.com/timmit147/matching-application/wiki/Codeplan)
+
 ## Onderzoek
 
 [Progressive Enhancement](https://github.com/timmit147/matching-application/wiki/Progressive-Enhancement)

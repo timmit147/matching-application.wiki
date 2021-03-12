@@ -87,4 +87,27 @@ Ook wat voor een probleem kan zorgen is dat je de tekst niet goed heb ingesprong
 </section>
 ```
 
+## Andere templates engines
+Ik heb 3 template engines naast elkaar gezet en ik vond Pug het fijnste lezen en de documentatie was duidelijker om te begrijpen.
+
+### Pug
+Korten tekst en makkelijk te begrijpen.
+
+```js
+<p>#{name}#{age}<p>
+```
+
+### EJS
+Lange tekst en het maken van een fout door bijvoorbeeld een = te vergeten is groot.
+
+```js
+<p><%= name %><%= age %></p>
+```
+### handlebarsjs
+Door te veel brackets zou ik hier sneller fouten maken.
+
+```js
+<p>{{name}}{{age}}</p>
+```
+
 

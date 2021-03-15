@@ -12,15 +12,7 @@
 
 [Codeplan](https://github.com/timmit147/matching-application/wiki/Codeplan)
 
-## Onderzoek
-
-[Template-engines](https://github.com/timmit147/matching-application/wiki/Template-engines)
-
-[Database-toevoegen](https://github.com/timmit147/matching-application/wiki/Database-toevoegen)
-
-[Deployment](https://github.com/timmit147/matching-application/wiki/Deployment)
-
-[Progressive Enhancement](https://github.com/timmit147/matching-application/wiki/Progressive-Enhancement)
+## Code
 
 [Front-end:-Scope](https://github.com/timmit147/matching-application/wiki/Front-end:-Scope)
 
@@ -30,11 +22,21 @@
 
 [Front-end: Hoisting](https://github.com/timmit147/matching-application/wiki/Front-end:-Hoisting)
 
-[Formater-en-linter](https://github.com/timmit147/matching-application/wiki/Formater-en-linter)
+[Progressive Enhancement](https://github.com/timmit147/matching-application/wiki/Progressive-Enhancement)
 
 [Refactored](https://github.com/timmit147/matching-application/wiki/Refactored)
 
 [Command-line](https://github.com/timmit147/matching-application/wiki/Command-line)
+
+## Github
+
+[Template-engines](https://github.com/timmit147/matching-application/wiki/Template-engines)
+
+[Database-toevoegen](https://github.com/timmit147/matching-application/wiki/Database-toevoegen)
+
+[Deployment](https://github.com/timmit147/matching-application/wiki/Deployment)
+
+[Formater-en-linter](https://github.com/timmit147/matching-application/wiki/Formater-en-linter)
 
 [Hosting](https://github.com/timmit147/matching-application/wiki/Hosting)
 

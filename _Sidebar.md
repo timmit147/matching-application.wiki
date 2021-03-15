@@ -34,6 +34,11 @@
 
 [Refactored](https://github.com/timmit147/matching-application/wiki/Refactored)
 
+[Command-line](https://github.com/timmit147/matching-application/wiki/Command-line)
+
+[Hosting](https://github.com/timmit147/matching-application/wiki/Hosting)
+
+
 ## Install
 
 [Install-local](https://github.com/timmit147/matching-application/wiki/Install-local)

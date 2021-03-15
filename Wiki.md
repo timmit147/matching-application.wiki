@@ -24,3 +24,13 @@ function test(){
 console.log("hello");
 }
 ```
+
+## Revisions
+Omdat je werkt op github kan je ook gebruik maken van revisions om te zien wat je hebt aangepast in de tekst als je bijvoorbeeld de verkeerden tekst hebt weg gegooid.
+
+![image](https://user-images.githubusercontent.com/29665951/111156864-805b7c80-8596-11eb-8913-c60677f66fb6.png)
+
+## Afbeeldingen
+Wanneer je afbeeldingen wil gebruiken in je wiki kan je een mapje maken met afbeeldingen en daar naartoe verwijzen in je wiki.
+
+```![image](url afbeelding)```

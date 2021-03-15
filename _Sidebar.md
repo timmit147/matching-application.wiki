@@ -38,6 +38,8 @@
 
 [Hosting](https://github.com/timmit147/matching-application/wiki/Hosting)
 
+[Git](https://github.com/timmit147/matching-application/wiki/Git)
+
 
 ## Install
 

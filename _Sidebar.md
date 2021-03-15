@@ -26,8 +26,6 @@
 
 [Refactored](https://github.com/timmit147/matching-application/wiki/Refactored)
 
-[Command-line](https://github.com/timmit147/matching-application/wiki/Command-line)
-
 [Template-engines](https://github.com/timmit147/matching-application/wiki/Template-engines)
 
 [Database-toevoegen](https://github.com/timmit147/matching-application/wiki/Database-toevoegen)
@@ -39,6 +37,8 @@
 [Formater-en-linter](https://github.com/timmit147/matching-application/wiki/Formater-en-linter)
 
 [Hosting](https://github.com/timmit147/matching-application/wiki/Hosting)
+
+[Command-line](https://github.com/timmit147/matching-application/wiki/Command-line)
 
 [Deployment](https://github.com/timmit147/matching-application/wiki/Deployment)
 

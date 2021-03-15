@@ -39,3 +39,10 @@ aanpassingen die jij hebt gemaakt.
 3a. Met een gitignore bestand kan je aangeven welke bestanden je niet in git wil hebben bijvoorbeeld wachtwoorden anders wordt dit meteen toegevoegd wanneer je een nieuw bestand aanmaakt.
 4. Type ```git commit``` om bestanden in de repository te zetten.
 5. Als laatsten doe je ```git push``` om de bestanden online te zetten.
+
+## Bronnen
+Noble Desktop. (2020, 3 december). Git Branches: List, Create, Switch to, Merge, Push, & Delete. git-branches. https://www.nobledesktop.com/learn/git/git-branches
+
+Wikipedia contributors. (2021, 15 maart). Git. Wikipedia. https://en.wikipedia.org/wiki/Git
+
+J. (2015, 7 oktober). How to: Create a git Merge Conflict. JonathanMH. https://jonathanmh.com/how-to-create-a-git-merge-conflict/

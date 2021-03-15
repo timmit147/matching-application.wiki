@@ -28,20 +28,19 @@
 
 [Command-line](https://github.com/timmit147/matching-application/wiki/Command-line)
 
-## Github
-
 [Template-engines](https://github.com/timmit147/matching-application/wiki/Template-engines)
 
 [Database-toevoegen](https://github.com/timmit147/matching-application/wiki/Database-toevoegen)
 
-[Deployment](https://github.com/timmit147/matching-application/wiki/Deployment)
+## Github
+
+[Git](https://github.com/timmit147/matching-application/wiki/Git)
 
 [Formater-en-linter](https://github.com/timmit147/matching-application/wiki/Formater-en-linter)
 
 [Hosting](https://github.com/timmit147/matching-application/wiki/Hosting)
 
-[Git](https://github.com/timmit147/matching-application/wiki/Git)
-
+[Deployment](https://github.com/timmit147/matching-application/wiki/Deployment)
 
 ## Install
 

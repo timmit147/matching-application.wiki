@@ -1,8 +1,8 @@
 # Closures 
 
-Een closure is een funtie in een funtie dat opnieuw opgeroepen kan worden.
+Een closure is een funtie in een funtie dat opnieuw opgeroepen kan worden en zijn eigen regels heeft.
 
-Een voorbeeld van een closure kan zijn een huis waarbij je een kamer hebt waarbij je niet uit de kamer mag komen je bent opgesloten. Met closure zorg je er voor dat je wel uit de kamer kan en dingen kan pakken zoals een koekje en deze dan in je eigen kamer opeten. Je kan dan ook meerderen kamers maken waarbij andere regels gelden.
+Een voorbeeld van een closure kan zijn een huis waarbij je een kamer hebt waar je eigen regels hebt maar wanneer je door het huis gaat lopen andere regels gelden. Closure zorgt er eigelijk voor dat  waarbij je niet uit de kamer mag komen je bent opgesloten. Met closure zorg je er voor dat je wel uit de kamer kan en dingen kan pakken zoals een koekje en deze dan in je eigen kamer opeten. Je kan dan ook meerderen kamers maken waarbij andere regels gelden.
 
 ```javascript
 function huis() {

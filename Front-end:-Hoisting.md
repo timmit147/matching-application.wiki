@@ -50,4 +50,4 @@ Sachdev, R. (2018, 10 juni). Hoisting in Javascript - Frontend Weekly. Medium. h
 
 codeWithSimran. (2021, 7 januari). Hoisting in JavaScript | Frontend interview series | Ep 3. YouTube. https://www.youtube.com/watch?v=7XbfeMQyW4Q
 
-https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+Hoisting - MDN Web Docs Glossary: Definitions of Web-related terms | MDN. (n.d.). MDN Web Docs. Retrieved February 28, 2021, from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting

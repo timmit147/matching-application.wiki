@@ -1,17 +1,11 @@
 # Hoisting
-Voordat een script gelanden wordt wordt er door het helen bestand gezocht of variablen worden opgeroepen. Wat het script dat doet is alle variablen de inhoud undefined geven. Het zelften gebeurd met funtions wanneer je een funtion maakt wordt dit opgeslagen voordat het script geladen wordt. Wanneer je let of const gebruikt wordt dit niet opgeslagen.
+Voordat een script gelanden wordt wordt er door het helen bestand gezocht of variablen en functies worden opgeroepen. Wat het script doet is alle variablen en functies in het geheugen bovenaan plaatsen maar blijven in de code op de zelfden plaats. let en const worden niet opgeslagen in het geheugen en zijn daarom ook geen hoisting.
 
 ## Voorbeelden
-### Hoisting variable
-Hoet javacript dit bestand leest is beginnen een variabele name te maken met zonder inhoud daarna console.log de inhoud name dat nu undefined is en daarna verandert die de variablen naar tim. Dus wanneer je de inhoud van de variabele later geeft dan dat je het oproept kan je de informatie niet gebruiken. Een tip om geen errors te krijgen is altijd de variabelen aan een begin van de scope gebruiken zodat je zeker weet dat de code werkt.
-```javascript
-console.log(name);
-var name: "tim";
-// undefined 
-```
 
 ### Hosting function
-Functies werken eigenlijk het zelfden als variabelen de functie wordt eerst gemaakt en boven het bestand geplaatst en daarna wordt de functie opgeroepen. 
+Wanneer je niet weet wat hosting is zou je denken dat wanneer je een functie gaat oproepen voordat die gemaakt is niet zou moeten werken maar doordat de functie is opgeslagen in het geheugen is het mogelijk of de functie te gebruiken voordat die is gemaakt. Hier onder zie je een voorbeeld dat eerst de functie wordt opgeroepen en daarna de functie gemaakt en de code nog steeds werkt.
+
 ```javascript
 Zeghallo();
 
@@ -20,29 +14,17 @@ console.log("hallo");
 }
 // hallo
 ```
-Wat javascript eigelijk in de achtergrond doet is de code opdraaien en dan eerst alle functies aanmaken en daarna de functies activereren het maakt dus niet uit waar je een functie plaats maar als je variabele gebruikt is het belangrijk dat deze boven de functie staan anders kan je de variabele niet gebruiken.
-```javascript
-Funtion Zeghallo(){
-console.log("hallo");
-}
 
-Zeghallo();
-// hallo
+### Hoisting variable
+Pas wanneer de variabele informatie geeft dan pas kan de variabele gebruiken in je code.
+```javascript
+console.log(num); //undefined
+var num;
+console.log(num); //undefined
+num = 6; 
+console.log(num); //6
 ```
 
-### Hoisting niet mogelijk met const let
-Wanneer je const of let gebruikt worden deze niet opgeslagen met hoiting.
-```javascript
-console.log(name);
-const name: "tim";
-// error
-```
-
-```javascript
-console.log(name);
-let name: "tim";
-// error
-```
 
 ## Phase: Creation
 Hier worden de funtions en variablen opgeslagen.

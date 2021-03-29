@@ -58,3 +58,5 @@ toevoegen();
 Zargar, M. (2020, 21 juni). Understanding Closures in JavaScript - The Startup. Medium. https://medium.com/swlh/understanding-closures-in-javascript-11da0f5fb1d5
 
 JavaScript Closures | Daniel Shiffman. (z.d.). shiffman. Geraadpleegd op 7 maart 2021, van https://shiffman.net/a2z/closures/
+
+JavaScript Closures | JavaScript Function Closures. Geraadpleegd op 7 maart 2021, van www.w3schools.com/js/js_function_closures.asp

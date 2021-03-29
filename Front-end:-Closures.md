@@ -36,6 +36,20 @@ teller();
 Je ziet dat het nummer van de teller niet hoger wordt wanneer je de functie opnieuw gebruikt omdat de variabele opnieuw wordt opgeroepen.
 
 
+## Closure
+Closure is eigelijk een functie in een functie waarbij de functie een variablen is zodat de informatie in de variabele wordt opgeslagen. De locale variabele wordt nu opgeslagen in de functie zodat de teller nu wel kan optellen.
+
+var toevoegen= (function () {
+  var teller= 0;
+  return function () {teller += 1; return counter}
+})();
+
+toevoegen();
+toevoegen();
+toevoegen();
+
+// the counter is now 3
+
 ## Bronnen
 
 Zargar, M. (2020, 21 juni). Understanding Closures in JavaScript - The Startup. Medium. https://medium.com/swlh/understanding-closures-in-javascript-11da0f5fb1d5

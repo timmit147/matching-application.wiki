@@ -1,66 +1,39 @@
 # Closures 
 
-Een closure is een funtie in een funtie dat opnieuw opgeroepen kan worden en zijn eigen regels heeft.
-
-Een voorbeeld van een closure kan zijn een huis waarbij je een kamer hebt waar je eigen regels hebt maar wanneer je door het huis gaat lopen andere regels gelden. Closure zorgt er eigelijk voor dat  waarbij je niet uit de kamer mag komen je bent opgesloten. Met closure zorg je er voor dat je wel uit de kamer kan en dingen kan pakken zoals een koekje en deze dan in je eigen kamer opeten. Je kan dan ook meerderen kamers maken waarbij andere regels gelden.
-
+## Global en local variable
+Wanneer je een variable maakt is een bestand dan is dit een global variabele wanneer je een variabele maakt in een functie is het een local variabele. Soms wil je een in een functie alleen een global variabele gebruiken om bijvoorbeeld een gebruikersnaam te tonen omdat dit in meerden functies gebruikt wordt.
 ```javascript
-function huis() {
-  let koekje= 'Ik pak een koekje buiten mijn kamer';
-
-  function kamer() {
-    console.log(koekje);
-  }
-
-  return kamer;
+var gebruikersnaam = "tim";
+function myFunction() {
+  console.log(gebruikersnaam );
 }
-
-const huis1 = huis();
-const huis2 = huis();
-huis1();
-huis2();
 ```
 
-
-# Closures
-Je hebt locale variabele en globale variabele met closure kan je globale variabele veranderen in een locale variabele de variabele is dan private. Een private variabele kan alleen gebruikt worden binnen de functie waar het is gemaakt omdat het verborgen is voor de rest van de code.
-
-Closure zit altijd standaard in javascript functies maar wanneer je een andere code taal gebruikt zonder closure zou je bijvoorbeeld altijd informatie moeten oproepen met bijvoorbeeld een query.
-
-Wanneer je bijvoorbeeld 2 timers wil maken waarbij ze alebij hun eigen tijd hebben dat niet gelinkt is aan 1 globale variable kan je gebruik maken van closure.
-
-closure is eigelijk een soort van een eigen omgeving dat afgezondert is van de buitenwereld
-
-Hier zie je wanneer je de variabele buiten de functie plaatst. Anderen functies kunnen gebruik maken van de globale variabele.
+Wanneer je een variabele wil gebruiken dat alleen local werkt plaats je de variabele in de functie.
 
 ```javascript
-var counter = 0;
+function myFunction() {
+  var gebruikersnaam = "tim";
+  console.log(gebruikersnaam );
+}
+```
 
-Funtion Timer(){
-consol.log(counter);
+Het nadeel van het maken van een local variabele is dat je deze niet kan updaten. Een voorbeeld kan zijn dat je een teller functie wil maken dat alleen werkt wanneer je de functie gebruikt dit kan niet omdat je elke keer wanneer je de functie maakt de variabele wordt gereset. Zie hier een voorbeeld van een teller zonder closure.
+
+```javascript
+Funtion teller(){
+var nummer= 0;
+nummer++
+consol.log(counter++);
 }
 
-Timer();
-// 0
-
-counter = 1;
-Timer();
+teller();
+// 1
+teller();
 // 1
 ```
 
-Hier zie je wanneer je de variabele binnen de functie plaatst. Alleen deze funtie kan gebruik maken van de variabele counter.
-
-```javascript
-Funtion Timer(){
-var counter = 0;
-consol.log(counter);
-}
-
-Timer();
-// 0
-```
-
-## Private variabele
+Je ziet dat het nummer van de teller niet hoger wordt wanneer je de functie opnieuw gebruikt omdat de variabele opnieuw wordt opgeroepen.
 
 
 ## Bronnen

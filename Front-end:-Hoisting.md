@@ -16,7 +16,7 @@ console.log("hallo");
 ```
 
 ### Hoisting variable
-Pas wanneer de variabele informatie geeft dan pas kan de variabele gebruiken in je code.
+Pas wanneer de variabele informatie geeft dan pas kan de variabele gebruiken in je code anders geeft die terug dat de variabele geen informatie heeft(undefined).
 ```javascript
 console.log(num); //undefined
 var num;
@@ -36,7 +36,7 @@ Zeghallo: fn();
 
 
 ## Phase: Execution
-In deze fase wordt de inhoud toegevoegd.
+In deze fase wordt de code gelezen van boven tot onder en worden krijgen de variabelen waardes.
 
 ```javascript
 Variable: 22

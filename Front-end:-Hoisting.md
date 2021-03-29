@@ -27,7 +27,7 @@ console.log(num); //6
 
 
 ## Phase: Creation
-In de creation fase worden de funtions en variablen opgeslagen in het geheugen wanneer deze hosting hebben. Omdat let en const niet worden opgeslagen in het geheugen kan je deze niet overal gebruiken in de code.
+In de creation fase worden de funtions en variablen opgeslagen in het geheugen wanneer deze hosting hebben. Omdat let en const niet worden opgeslagen in het geheugen kan je deze niet overal gebruiken in de code. Alleen de declarations worden opgeslagen van de variabelen niet de inhoud van de variabelen.
 
 ```javascript
 Variable: undefined 
@@ -36,7 +36,7 @@ Zeghallo: fn();
 
 
 ## Phase: Execution
-In deze fase wordt de code gelezen van boven tot onder en worden krijgen de variabelen waardes.
+In deze fase wordt de code gelezen van boven tot onder en krijgen de variabelen waardes die dan worden uitgevoerd in bij voorbeeld een functie.
 
 ```javascript
 Variable: 22
@@ -44,7 +44,6 @@ Zeghallo: Funtion Zeghallo(){
 console.log("hallo");
 }
 ```
-
 
 ## Bronnen
 Sachdev, R. (2018, 10 juni). Hoisting in Javascript - Frontend Weekly. Medium. https://medium.com/front-end-weekly/hoisting-in-javascript-e049dc9bf086

@@ -2,6 +2,7 @@
 
 ## Global en local variable
 Wanneer je een variable maakt is een bestand dan is dit een global variabele wanneer je een variabele maakt in een functie is het een local variabele. Soms wil je een in een functie alleen een global variabele gebruiken om bijvoorbeeld een gebruikersnaam te tonen omdat dit in meerden functies gebruikt wordt.
+
 ```javascript
 var gebruikersnaam = "tim";
 function myFunction() {
@@ -24,7 +25,7 @@ Het nadeel van het maken van een local variabele is dat je deze niet kan updaten
 Funtion teller(){
 var nummer= 0;
 nummer++
-consol.log(counter++);
+consol.log(nummer);
 }
 
 teller();
@@ -39,9 +40,10 @@ Je ziet dat het nummer van de teller niet hoger wordt wanneer je de functie opni
 ## Closure
 Closure is eigelijk een functie in een functie waarbij de functie een variablen is zodat de informatie in de variabele wordt opgeslagen. De locale variabele wordt nu opgeslagen in de functie zodat de teller nu wel kan optellen.
 
+```javascript
 var toevoegen= (function () {
   var teller= 0;
-  return function () {teller += 1; return counter}
+  return function () {teller += 1; return teller }
 })();
 
 toevoegen();
@@ -49,6 +51,7 @@ toevoegen();
 toevoegen();
 
 // the counter is now 3
+```
 
 ## Bronnen
 

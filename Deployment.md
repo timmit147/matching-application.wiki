@@ -19,3 +19,13 @@ var client = new MongoClient(process.env.URL);
 Wanneer je een error krijgt kan je met redeploy opnieuw de server runnen met de aanpassingen die je hebt gedaan.
 
 ![image](https://user-images.githubusercontent.com/29665951/110476924-d8036f00-80e2-11eb-9c29-2c922586bc00.png)
+
+## ip whitelisten
+Een stomme fout die ik had gemaakt is dat wanneer je een website deployed moet je het ip van de hosting toevoegen op mongo db omdat anders je geen toegang krijgt om data op te vragen.
+
+![image](https://user-images.githubusercontent.com/29665951/113168395-eb6aab80-9244-11eb-99cd-239a111ae993.png)
+
+Uiteindelijk is het gelukt en kan je de website bezoeken met.
+[https://matching-application-tim.herokuapp.com/](https://matching-application-tim.herokuapp.com/)
+
+

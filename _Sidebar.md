@@ -39,8 +39,6 @@
 
 [Formater-en-linter](https://github.com/timmit147/matching-application/wiki/Formater-en-linter)
 
-[Hosting](https://github.com/timmit147/matching-application/wiki/Hosting)
-
 [Command-line](https://github.com/timmit147/matching-application/wiki/Command-line)
 
 [Vergelijking-hosting](https://github.com/timmit147/matching-application/wiki/Vergelijking-hosting)

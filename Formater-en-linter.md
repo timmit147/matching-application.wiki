@@ -27,6 +27,6 @@ Je kan met met deze linter in de code fouten zien maar ook alle errors zien in e
 ![image](https://user-images.githubusercontent.com/29665951/109300964-867ff800-7837-11eb-886c-7fc84a94ca0e.png)
 
 ## Algemeen
-Ik zie waarom mensen bepaalden formater en linter fijn vinden maar ik ben juist iemand die zelf in de hand wil hebben wat er gebeurd in mijn code.
+Ik zie waarom mensen bepaalden formater en linter fijn vinden maar ik ben juist iemand die zelf in de hand wil hebben wat er gebeurd in mijn code. Ik vind de Prettify wel heel handig en ga ik blijfen gebruiken omdat wanneer je code aanpast vergeet ik soms om de code netjes te maken en met Prettify staat je code altijd netjes.
 
 

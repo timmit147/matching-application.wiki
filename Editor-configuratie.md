@@ -26,5 +26,11 @@ Als je in de zoekbalk zoekt naar Preferences settings kan je instellingen verand
 
 ![image](https://user-images.githubusercontent.com/29665951/113160432-c9215f80-923d-11eb-9aea-720e6fba2c53.png)
 
+## Installeren package
+Wanneer je een package wil toevoegen type je ```Install package``` en opent er een venster waar je kan zoeken op allen plugins die gemaakt zijn voor Sublime. Bovenaan staan bijvoorbeeld een aantal themas die je kan downloaden dat bijvoorbeeld de achtergrond kleur aanpast en de tekst kleur bijvoorbeeld groen maakt.
+
+![image](https://user-images.githubusercontent.com/29665951/113161466-b4919700-923e-11eb-886d-cc404ef7f270.png)
+
+
 
 

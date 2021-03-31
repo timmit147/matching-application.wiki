@@ -30,6 +30,9 @@
 
 [Database-toevoegen](https://github.com/timmit147/matching-application/wiki/Database-toevoegen)
 
+[Code-standaard](https://github.com/timmit147/matching-application/wiki/Code-standaard)
+
+
 ## Github
 
 [Git](https://github.com/timmit147/matching-application/wiki/Git)

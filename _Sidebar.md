@@ -45,6 +45,8 @@
 
 [Deployment](https://github.com/timmit147/matching-application/wiki/Deployment)
 
+[Editor-configuratie](https://github.com/timmit147/matching-application/wiki/Editor-configuratie)
+
 
 
 ## Install

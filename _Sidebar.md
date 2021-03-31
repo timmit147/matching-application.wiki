@@ -43,7 +43,7 @@
 
 [Command-line](https://github.com/timmit147/matching-application/wiki/Command-line)
 
-[Onderzoek-deployment](https://github.com/timmit147/matching-application/wiki/Onderzoek-deployment)
+[Vergelijking-hosting](https://github.com/timmit147/matching-application/wiki/Vergelijking-hosting)
 
 [Deployment](https://github.com/timmit147/matching-application/wiki/Deployment)
 

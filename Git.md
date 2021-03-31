@@ -40,6 +40,11 @@ aanpassingen die jij hebt gemaakt.
 4. Type ```git commit``` om bestanden in de repository te zetten.
 5. Als laatsten doe je ```git push``` om de bestanden online te zetten.
 
+## GIT strategie
+Wanneer je samen werkt met andere personen moet je verschillenden branches maken elke branch is een functionaliteit. Css-homepagina staat bijvoorbeeld de aanpassingen van de homepagina en database-koppelen is het toevoegen van de database.
+
+Wanneer je de code van je eigen branch wil samenvoegen met de main moet je een pull request doen en minimaal 1 persoon moet kijken of de code klopt. Wanneer er een fout zit in de pull moet je de code aanpassen op je eigen branch. Bij een merge conflict moet je samen met de persoon waarmee je het conflict bespreken welke code de goede code is.
+
 ## Bronnen
 Noble Desktop. (2020, 3 december). Git Branches: List, Create, Switch to, Merge, Push, & Delete. git-branches. https://www.nobledesktop.com/learn/git/git-branches
 

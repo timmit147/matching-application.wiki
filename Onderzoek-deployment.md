@@ -1,4 +1,4 @@
-# Hosting
+# Keuze deployment
 Wanneer je gebruik maakt van een node.js in je website heb je daarvoor een hosting nodig die dat kan runnen. Ik heb onderzoek gedaan naar 2 hosting website vercel en Heroku. 
 
 ## Vercel

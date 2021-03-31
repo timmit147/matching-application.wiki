@@ -32,6 +32,7 @@
 
 [Code-standaard](https://github.com/timmit147/matching-application/wiki/Code-standaard)
 
+[Editor-configuratie](https://github.com/timmit147/matching-application/wiki/Editor-configuratie)
 
 ## Github
 
@@ -44,8 +45,6 @@
 [Vergelijking-hosting](https://github.com/timmit147/matching-application/wiki/Vergelijking-hosting)
 
 [Deployment](https://github.com/timmit147/matching-application/wiki/Deployment)
-
-[Editor-configuratie](https://github.com/timmit147/matching-application/wiki/Editor-configuratie)
 
 
 
